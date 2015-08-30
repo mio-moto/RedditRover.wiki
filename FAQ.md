@@ -1,5 +1,3 @@
-# FAQ
-
 #### How do I login my plugin? How do I use OAuth for it?
 
 Every plugin needs a seperate OAuth file. You can create an app on your main account [here](https://www.reddit.com/prefs/apps/) - and most importantly is setting the callback-url to ```http://127.0.0.1:65010/authorize_callback```. Now copy/paste the App Key and the App Secret and log in your browser with your bots account. Instantiate (by either running the core bot or the plugin itself) the plugin and while trying to authenticate, it will open the Reddit OAuth dialog. Accept it and the credentials (token, refresh token) are automatically added.
